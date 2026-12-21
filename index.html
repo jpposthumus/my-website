@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -43,8 +43,8 @@
     <a href="https://bsky.app/profile/jpposthumus.nl" target="_blank" rel="noopener">
       <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Bluesky_Logo.svg" alt="BlueSky Logo">
     </a>
-    <a id="signal-link" href="#" target="_blank" rel="noopener" title="Stuur een Signal-bericht">
-      <img src="Signal-Logo-Ultramarine.svg" alt="Signal Logo">
+    <a id="signal-link" href="#" target="_blank" rel="noopener">
+      <img src="Signal.png" alt="Signal Logo">
     </a>
     <a href="https://www.linkedin.com/in/posthumus" target="_blank" rel="noopener" class="hidden">
       <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn Logo">
@@ -54,7 +54,7 @@
     </a>
   </div>
 
-  <div class="footer-text">Posthumus 2026</div>
+  <div class="footer-text">Posthumus <span id="jaar">2026</span></div>
 
   <script>
     const delen = [
@@ -63,6 +63,7 @@
       "DtHopGcpTipypzECmJWpFh5yLwLGPxgDO"
     ];
     document.getElementById("signal-link").href = delen.join("");
+    document.getElementById("jaar").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
