@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>J.P. Posthumus</title>
   <link rel="icon" type="image/png" href="JP.png">
   <style>
@@ -25,6 +26,7 @@
     .logo-container img {
       width: 64px;
       height: auto;
+      display: block;
     }
     .footer-text {
       margin-top: 20px;
@@ -34,21 +36,33 @@
     .hidden {
       display: none;
     }
-    
   </style>
 </head>
 <body>
   <div class="logo-container">
-    <a href="https://bsky.app/profile/jpposthumus.nl" target="_blank">
+    <a href="https://bsky.app/profile/jpposthumus.nl" target="_blank" rel="noopener">
       <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Bluesky_Logo.svg" alt="BlueSky Logo">
     </a>
-    <a href="https://www.linkedin.com/in/posthumus" target="_blank" class="hidden">
+    <a id="signal-link" href="#" target="_blank" rel="noopener" title="Stuur een Signal-bericht">
+      <img src="Signal-Logo-Ultramarine.svg" alt="Signal Logo">
+    </a>
+    <a href="https://www.linkedin.com/in/posthumus" target="_blank" rel="noopener" class="hidden">
       <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn Logo">
     </a>
-    <a rel="me" href="https://mastodon.nl/@jpposthumus" target="_blank">
+    <a rel="me noopener" href="https://mastodon.nl/@jpposthumus" target="_blank">
       <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Mastodon_logotype_%28simple%29_new_hue.svg" alt="Mastodon Logo">
     </a>
   </div>
+
   <div class="footer-text">Posthumus 2026</div>
+
+  <script>
+    const delen = [
+      "https://signal", ".me/#eu/",
+      "_8PDxlAZsX3Jix7EHYeRpz0O68TO8LU",
+      "DtHopGcpTipypzECmJWpFh5yLwLGPxgDO"
+    ];
+    document.getElementById("signal-link").href = delen.join("");
+  </script>
 </body>
 </html>
